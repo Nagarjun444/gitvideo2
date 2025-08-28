@@ -1,7 +1,7 @@
 
 module up_counter_10 (clk,reset,enable,count);
 
-input clk,reset,en;
+input clk,reset,enable;
 output reg [3:0] count;
 
 

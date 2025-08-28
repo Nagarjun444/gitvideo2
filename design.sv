@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 
 module up_counter_10 (clk,reset,enable,count);
 
