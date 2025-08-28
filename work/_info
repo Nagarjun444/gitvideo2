@@ -1,0 +1,204 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dN:/practise
+T_opt
+!s110 1756037417
+V6ZXn@WkzR5h>9`Ln<2n5E3
+Z1 04 9 4 work design_tb fast 0
+=1-28dfeb99b0ba-68ab0129-1d3-1d58
+Z2 o-quiet -auto_acc_if_foreign -work work +acc
+n@_opt
+Z3 OE;O;10.4e;61
+R0
+T_opt1
+!s110 1756194319
+V8C6gPdz5Q2[B8dh]:PO]N3
+R1
+=1-28dfeb99b0ba-68ad660f-c5-6d0
+o-quiet -auto_acc_if_foreign -work work
+n@_opt1
+R3
+T_opt2
+!s110 1747069983
+V?;il9i<iMF>QYbN73lN6N0
+04 2 4 work tb fast 0
+=1-28dfeb99b0ba-68222c1f-1e-700
+R2
+n@_opt2
+R3
+R0
+vDesign
+Z4 DXx6 sv_std 3 std 0 22 WmjPaeP=7F5?QFXzJ>D[Q2
+!s110 1756037324
+!i10b 1
+!s100 0^NlFGmnQF[5ckI]<IoJP1
+ITmNP0ReQZFEdd31Gf=Uz>1
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 !s105 design_sv_unit
+S1
+R0
+w1756037317
+Z7 8N:\practise\design.sv
+Z8 FN:\practise\design.sv
+L0 1
+Z9 OE;L;10.4e;61
+r1
+!s85 0
+31
+!s108 1756037324.000000
+Z10 !s107 N:\practise\design.sv|
+Z11 !s90 -##implicit##push_minusfile_path##|C:/questasim_10.4e/examples/vlog.opt|-##implicit##pop_minusfile_path##|-reportprogress|300|-work|work|-vopt|-sv|-covercells|-cover|sbceft3|-stats=none|N:\practise\design.sv|
+!i113 0
+Z12 !s102 -covercells -cover sbceft3
+Z13 o-work work -sv -covercells -cover sbceft3 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z14 tCoverage 63
+n@design
+vdesign_tb
+R4
+!s110 1756194304
+!i10b 1
+!s100 YJTm;;^a=FP>bEez8[TLP1
+IC4>][:T;JTiM5Vl8?V;oc1
+R5
+!s105 design_testbench_sv_unit
+S1
+R0
+w1756194299
+8N:\practise\design_testbench.sv
+FN:\practise\design_testbench.sv
+L0 1
+R9
+r1
+!s85 0
+31
+!s108 1756194304.000000
+!s107 N:\practise\design_testbench.sv|
+!s90 -##implicit##push_minusfile_path##|C:/questasim_10.4e/examples/vlog.opt|-##implicit##pop_minusfile_path##|-reportprogress|300|-work|work|-vopt|-sv|-covercells|-cover|sbceft3|-stats=none|N:\practise\design_testbench.sv|
+!i113 0
+R12
+R13
+R14
+vfsm_1010
+R4
+!s110 1746862457
+!i10b 1
+!s100 YG_;c[12h`@9V?DlXo0`M0
+I<GI7g6A4PaCaPaIoAK03_0
+R5
+!s105 fsm_design_sv_unit
+S1
+R0
+w1746862450
+8N:\practise\fsm_design.sv
+FN:\practise\fsm_design.sv
+L0 6
+R9
+r1
+!s85 0
+31
+!s108 1746862457.000000
+!s107 N:\practise\fsm_design.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|N:\practise\fsm_design.sv|
+!i113 0
+Z15 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vtb
+R4
+!s110 1747070464
+!i10b 1
+!s100 :2bYmKg6>J;@obif4YmUK2
+IaP6;Mz<UT25YBoMJSl0;j2
+R5
+!s105 testbench1_sv_unit
+S1
+R0
+w1747069960
+8N:/practise/testbench/testbench1.sv
+FN:/practise/testbench/testbench1.sv
+L0 1
+R9
+r1
+!s85 0
+31
+!s108 1747070464.000000
+!s107 N:/practise/testbench/testbench1.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|N:/practise/testbench/testbench1.sv|
+!i113 0
+R15
+vtb_fsm
+R4
+!s110 1746862088
+!i10b 1
+!s100 R3]9FfUE>dzQzjCQL3jL41
+I7aT:BZ:L3gaADOckk9C?[0
+R5
+!s105 testbench_sv_unit
+S1
+R0
+w1746861949
+8N:/practise/testbench.sv
+FN:/practise/testbench.sv
+L0 1
+R9
+r1
+!s85 0
+31
+!s108 1746862088.000000
+!s107 N:/practise/testbench.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|N:/practise/testbench.sv|
+!i113 0
+R15
+vtestbench
+R4
+!s110 1746985918
+!i10b 1
+!s100 i>YabZb1=0^OlREUJbfg^3
+I;fH2=?LRTH;1b@<dj2m8=2
+R5
+!s105 system_verilog_sv_unit
+S1
+R0
+w1746985906
+8N:/practise/system_verilog.sv
+FN:/practise/system_verilog.sv
+L0 1
+R9
+r1
+!s85 0
+31
+!s108 1746985918.000000
+!s107 N:/practise/system_verilog.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|N:/practise/system_verilog.sv|
+!i113 0
+R15
+vup_counter_10
+R4
+!s110 1756193737
+!i10b 1
+!s100 Ji_;CZ__h6z0_EjzJaeU42
+ImH8O1nIG1?o3znI[>BZ^Q0
+R5
+R6
+S1
+R0
+w1756193699
+R7
+R8
+L0 2
+R9
+r1
+!s85 0
+31
+!s108 1756193737.000000
+R10
+R11
+!i113 0
+R12
+R13
+R14

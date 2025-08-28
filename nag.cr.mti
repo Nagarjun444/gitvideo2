@@ -1,0 +1,8 @@
+N:/practise/testbench/testbench1.sv {1 {vlog -work work -vopt -sv -stats=none N:/practise/testbench/testbench1.sv
+QuestaSim vlog 10.4e Compiler 2016.04 Apr  9 2016
+-- Compiling module tb
+
+Top level modules:
+	tb
+
+} {} {}}

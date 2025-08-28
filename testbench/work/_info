@@ -1,0 +1,33 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dN:/practise/testbench
+vtb
+DXx6 sv_std 3 std 0 22 WmjPaeP=7F5?QFXzJ>D[Q2
+VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 :2bYmKg6>J;@obif4YmUK2
+ImB^ozi<o@kCdSB>FdkWYX3
+!s105 testbench1_sv_unit
+S1
+R0
+w1747069960
+8testbench1.sv
+Ftestbench1.sv
+L0 1
+OE;L;10.4e;61
+!s108 1747153924.000000
+!s107 testbench1.sv|
+!s90 -reportprogress|300|testbench1.sv|+incdir+C:/questasim_10.4e/verilog_src/uvm-1.1d/src|
+!i113 0
+o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+!s92 +incdir+C:/questasim_10.4e/verilog_src/uvm-1.1d/src -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact

@@ -1,0 +1,15 @@
+N:/practise/testbench.sv {1 {vlog -work work -vopt -sv -stats=none N:/practise/testbench.sv
+QuestaSim vlog 10.4e Compiler 2016.04 Apr  9 2016
+-- Compiling module tb_fsm
+
+Top level modules:
+	tb_fsm
+
+} {} {}} N:/practise/fsm_design.sv {1 {vlog -work work -vopt -sv -stats=none {N:\practise\fsm_design.sv}
+QuestaSim vlog 10.4e Compiler 2016.04 Apr  9 2016
+-- Compiling module fsm_1010
+
+Top level modules:
+	fsm_1010
+
+} {} {}}
